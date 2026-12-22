@@ -8,14 +8,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v3
-    - name: Set up Python 3.11.0
-      uses: actions/setup-python@v2
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v5
       with:
-        python-version: 3.11.0
+        python-version: "3.11"
     - name: Install dependencies
       run: |
-        # Use pip==20.2 because some pkg are autdated and it crashes on higer versions 
-        python -m pip install pip==20.2
         pip install flake8
     - name: Lint with flake8
       run: |
@@ -29,14 +27,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v3
-    - name: Set up Python 3.11.0
-      uses: actions/setup-python@v2
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v5
       with:
-        python-version: 3.11.0
+        python-version: "3.11"
     - name: Install dependencies
       run: |
-        # Use pip==20.2 because some pkg are autdated and it crashes on higer versions 
-        python -m pip install pip==20.2
         pip install pytest pytest-cov
         if [ -f requirements-dev.txt ]; then pip install -r requirements-dev.txt; fi
     - name: Test with pytest
