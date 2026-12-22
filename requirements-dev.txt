@@ -4,3 +4,4 @@ smart-open~=5.1
 vcrpy>=7.0.0
 requests
 certifi==2026.10.18
+python-dateutil>=2.9.0.post0,<3.0.0
