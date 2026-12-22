@@ -14,8 +14,6 @@ jobs:
         python-version: "3.11"
     - name: Install dependencies
       run: |
-        # Use pip==20.2 because some pkg are autdated and it crashes on higer versions 
-        python -m pip install pip==20.2
         pip install flake8
     - name: Lint with flake8
       run: |
@@ -35,8 +33,6 @@ jobs:
         python-version: "3.11"
     - name: Install dependencies
       run: |
-        # Use pip==20.2 because some pkg are autdated and it crashes on higer versions 
-        python -m pip install pip==20.2
         pip install pytest pytest-cov
         if [ -f requirements-dev.txt ]; then pip install -r requirements-dev.txt; fi
     - name: Test with pytest
